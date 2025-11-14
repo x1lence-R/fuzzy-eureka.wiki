@@ -10,3 +10,4 @@ pie title Распределение задач
 
 
 !![Мой график](./github/git.png)
+![alt](git.png)
